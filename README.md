@@ -3,8 +3,7 @@
 ## Instalar
 
 ```
-claude plugin marketplace add 3clicksrh/claude-plugins
-claude plugin install 3clicksrh-api@3clicksrh-plugins
+claude plugin install 3clicksrh --marketplace 3clicksrh/claude-plugins
 ```
 
 Na primeira chamada de ferramenta, o navegador abre sozinho — digite a URL/nome

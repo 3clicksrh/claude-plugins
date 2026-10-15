@@ -4,8 +4,8 @@
   "owner": { "name": "3ClicksRH" },
   "plugins": [
     {
-      "name": "3clicksrh-api",
-      "source": "./plugins/3clicksrh-api",
+      "name": "3clicksrh",
+      "source": "./plugins/3clicksrh",
       "description": "Ferramentas de leitura da 3ClicksRH via MCP (colaboradores, férias)"
     }
   ]

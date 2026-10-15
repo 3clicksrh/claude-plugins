@@ -1,10 +1,10 @@
 {
-  "name": "3clicksrh-api",
+  "name": "3clicksrh",
   "description": "Ferramentas de leitura da 3ClicksRH via MCP (colaboradores, férias)",
   "version": "0.1.0",
   "author": { "name": "3ClicksRH" },
   "mcpServers": {
-    "3clicksrh-api": {
+    "3clicksrh": {
       "type": "http",
       "url": "https://api.3clicksapp.com.br/api/v2/mcp/rpc"
     }
