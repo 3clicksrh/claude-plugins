@@ -1,0 +1,12 @@
+{
+  "name": "3clicksrh-plugins",
+  "description": "Plugins oficiais da 3ClicksRH pro Claude Code",
+  "owner": { "name": "3ClicksRH" },
+  "plugins": [
+    {
+      "name": "3clicksrh-api",
+      "source": "./plugins/3clicksrh-api",
+      "description": "Ferramentas de leitura da 3ClicksRH via MCP (colaboradores, férias)"
+    }
+  ]
+}
