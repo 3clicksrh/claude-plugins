@@ -1,7 +1,7 @@
 {
   "name": "3clicksrh",
-  "description": "Ferramentas de leitura da 3ClicksRH via MCP (colaboradores, férias)",
-  "version": "0.1.0",
+  "description": "Conecta o Claude ao 3ClicksRH via MCP: consulta e proposta de ações em Portal RH, Gestão de Desempenho e Admissão Digital, no perfil do próprio usuário. Leitura é direta; escrita só acontece depois da sua aprovação.",
+  "version": "0.2.0",
   "author": { "name": "3ClicksRH" },
   "mcpServers": {
     "3clicksrh": {
