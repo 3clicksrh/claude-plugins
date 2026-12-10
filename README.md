@@ -20,15 +20,7 @@ login normalmente. Em produção o login é sempre manual e os dados são reais.
 - Segue o **seu perfil**: o Claude nunca vê nem altera o que você não poderia
   ver ou alterar na tela do sistema.
 
-## Testar em development
-
-O plugin aponta para produção. Para testar sem risco, com dados de teste:
-
-```
-claude mcp add --transport http 3clicksrh-dev https://api-development.3clicksapp.com.br/api/v2/mcp/rpc
-```
-
 ## Guia completo
 
-Passo a passo no app do Claude, primeiro teste, problemas comuns e cuidados em
-produção: `docs/mcp/guia-de-conexao.md` no repositório `3clicksrh/3ClicksRH-API`.
+Passo a passo no app do Claude, primeiro teste e problemas comuns: peça o guia
+de conexão ao time da 3ClicksRH.
