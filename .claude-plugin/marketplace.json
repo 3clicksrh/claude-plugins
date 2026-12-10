@@ -6,7 +6,7 @@
     {
       "name": "3clicksrh",
       "source": "./plugins/3clicksrh",
-      "description": "Ferramentas de leitura da 3ClicksRH via MCP (colaboradores, férias)"
+      "description": "Conecta o Claude ao 3ClicksRH (produção): consulta e proposta de ações em Portal RH, Gestão de Desempenho e Admissão Digital. Leitura direta; escrita só com a sua aprovação."
     }
   ]
 }
